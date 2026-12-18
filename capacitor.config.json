@@ -1,0 +1,17 @@
+{
+  "appId": "com.nexorainteractive.brainquest",
+  "appName": "Nexora Interactive",
+  "webDir": "frontend",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0B1120"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "backgroundColor": "#000000",
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}

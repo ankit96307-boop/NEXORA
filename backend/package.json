@@ -1,0 +1,15 @@
+{
+  "name": "nexora-interactive-backend",
+  "version": "1.0.0",
+  "description": "Nexora Interactive Brain Training & Puzzle Platform Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_backend.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Nexora Interactive",
+  "license": "PROPRIETARY"
+}
